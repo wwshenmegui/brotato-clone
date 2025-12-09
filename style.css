@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    background: #222;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+canvas {
+    background: #3a3a3a;
+    border: 4px solid #111;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+#ui-layer {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    pointer-events: none;
+}
+.stat { font-size: 18px; font-weight: bold; margin-bottom: 5px; text-shadow: 1px 1px 0 #000; }
+
+/* Overlays */
+#shop-menu, #game-over {
+    display: none;
+    position: absolute;
+    background: rgba(0, 0, 0, 0.95);
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid #555;
+    z-index: 10;
+}
+button {
+    background: #5e8c61;
+    border: none;
+    color: white;
+    padding: 15px 30px;
+    font-size: 18px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+button:hover { background: #7ab57e; transform: scale(1.05); }
+h1 { margin-top: 0; color: #ffcc00; }
+
+/* Shop Cards */
+.upgrade-card {
+    display: inline-block;
+    background: #444;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+    width: 150px;
+    cursor: pointer;
+    border: 2px solid #666;
+    vertical-align: top;
+}
+.upgrade-card:hover { border-color: #fff; background: #555; }
+
+/* HP Bar */
+.hp-bar-bg { width: 200px; height: 20px; background: #444; border: 2px solid #000; margin-top: 10px; }
+.hp-bar-fill { width: 100%; height: 100%; background: #c0392b; transition: width 0.1s; }
+.wave-timer { position: absolute; top: 20px; right: 20px; font-size: 24px; font-weight: bold; pointer-events: none; }

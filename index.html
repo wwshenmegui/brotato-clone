@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Brotato Clone - Structured</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+    <div id="ui-layer">
+        <div class="stat" style="color: #2ecc71">Materials: <span id="material-count">0</span></div>
+        <div class="stat">Wave: <span id="wave-count">1</span></div>
+        <div class="hp-bar-bg"><div id="hp-bar" class="hp-bar-fill"></div></div>
+    </div>
+    
+    <div class="wave-timer" id="timer-display">20</div>
+
+    <div id="shop-menu">
+        <h1>WAVE COMPLETE</h1>
+        <p>Choose an upgrade:</p>
+        <div id="upgrade-container"></div>
+        <br>
+        <button onclick="Game.nextWave()">Start Next Wave</button>
+    </div>
+
+    <div id="game-over">
+        <h1 style="color: #e74c3c">YOU DIED</h1>
+        <p>Waves Survived: <span id="final-wave"></span></p>
+        <button onclick="location.reload()">Try Again</button>
+    </div>
+
+    <script src="js/game.js"></script>
+    <script src="js/entities.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
